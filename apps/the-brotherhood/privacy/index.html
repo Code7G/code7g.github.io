@@ -43,7 +43,7 @@
             <div class="wrap prose">
                 <p class="crumbs"><a href="../../../privacy/">Privacy policies</a> / <a href="../">The Brotherhood</a></p>
                 <h1>Privacy Policy for The Brotherhood</h1>
-                <p class="updated">Last updated: November 17, 2026</p>
+                <p class="updated">Last updated: December 4, 2026</p>
 
                 <p>The Brotherhood ("the app") is a free fitness app for Android published by Code7G ("we", "us"). Most of the app - your workouts, food log, steps, reminders, streaks, quests, profile and settings - runs and stays entirely on your device. This policy explains what data leaves your device, why, and the choices you have.</p>
                 <p>If you have questions, contact us at <strong><a href="mailto:coder.7g@gmail.com">coder.7g@gmail.com</a></strong>.</p>
@@ -57,6 +57,7 @@
                     <li><strong>About you</strong> (optional, asked at setup and editable in Settings): your fitness goal, experience, where and on which days you train, and any health concerns you tick (such as knees, lower back or heart / blood pressure). They are used only on your device, to adapt your plan and swap or mark exercises, and never for analytics or advertising.</li>
                     <li><strong>Steps:</strong> your daily step counts, step goal, and the distance and calories estimated from them.</li>
                     <li><strong>Recorded workouts:</strong> sessions imported from Health Connect (activity, time, distance, active calories, heart rate and the name of the app that recorded them).</li>
+                    <li><strong>Health Connect readings</strong> (only what you allow): the last 14 days' active and total calories burned, workout times and resting heart rate, and your latest weigh-in and body fat.</li>
                     <li><strong>Progress:</strong> XP, levels, streaks, quests, the in-app currency (Discipline), cosmetics and reminders.</li>
                 </ul>
                 <p>If you uninstall the app or clear its data, all of this is permanently deleted. We cannot restore it, because we never had a copy.</p>
@@ -67,16 +68,34 @@
                     <li><strong>Health Connect</strong> (Android's health data hub, which can include steps from a watch or other apps).</li>
                     <li><strong>Your phone's step counter</strong>, which requires the "Physical activity" permission.</li>
                 </ul>
-                <p>If you connect Health Connect, you can also allow - each one separately, in Health Connect's own screen - the app to:</p>
+                <p>If you connect Health Connect, you choose each kind of data separately, in the app's Settings &rarr; Connected devices (each switch first explains what it does, then asks Health Connect for just that permission) or in Health Connect's own screen. The app can:</p>
                 <ul>
-                    <li><strong>read exercise sessions, distance, active calories burned and heart rate</strong>, so workouts your watch or other apps record are added to your workout history as verified workouts (they earn XP, count for quests and keep your streak), and heart rate measured during a workout you logged in the app is shown with it;</li>
-                    <li><strong>write exercise sessions</strong>, so the workouts you log in the app appear in Health Connect for your other fitness apps.</li>
+                    <li><strong>read exercise sessions and distance</strong>, so workouts your watch or other apps record are added to your workout history as verified workouts (they earn XP, count for quests and keep your streak);</li>
+                    <li><strong>read active and total calories burned</strong>, shown on the Steps screen; on days with step tracking on, your daily calorie budget uses the larger of the app's own estimate and the active calories your watch or other apps measured;</li>
+                    <li><strong>read heart rate and resting heart rate</strong>, to show your heart rate during a workout you logged in the app and your resting heart rate on the Steps screen;</li>
+                    <li><strong>read weight and body fat</strong>, to show your latest weigh-in (for example from a smart scale) beside your body details, with a button to use it. Your own entry is never changed unless you press that button;</li>
+                    <li><strong>write exercise sessions and their active calories</strong>, so the workouts and cardio you finish in the app appear in Health Connect for your watch and other fitness apps;</li>
+                    <li><strong>write weight</strong>, the weight you save in your body details (at most one entry a day);</li>
+                    <li><strong>write nutrition</strong>, each food you log with its calories, protein, carbohydrates, fat, fibre and the vitamins and minerals the app knows for it;</li>
+                    <li><strong>write hydration</strong>, the water you drink each day.</li>
                 </ul>
-                <p>The app reads Health Connect only while it is open. Only sessions from the day you connected onward are imported.</p>
+                <p>What you change or delete in the app is changed or deleted in Health Connect too. The app reads Health Connect only while it is open; in the background it only writes, every few hours and shortly after a change. Only sessions from the day you connected onward are imported, and only food and water from the day you allowed writing them are written.</p>
+                <p>You can disconnect in Settings &rarr; Connected devices. That stops all reading and writing, gives back every Health Connect permission, and can also delete everything the app wrote to Health Connect.</p>
                 <p>If you start a cardio session, the app also stores its time, step counts and your phone's air-pressure readings (used to estimate height changes) on your device. It doesn't use your location, and this data doesn't leave your device.</p>
-                <p>Step data is used only to show your daily steps against your step goal, estimate distance and calories burned, add those calories to your daily calorie budget, and give in-app rewards (step goal XP, step quests, and keeping your training streak on a training day when you reach your step goal). Workout data is used only for your workout history, calorie budget and the same in-app rewards. Step and workout data is stored only on your device. It is <strong>never</strong> sent to us, to Google (other than Health Connect itself, which runs on your device), or to any third party, and it is never used for advertising or sold.</p>
+                <p>Step data is used only to show your daily steps against your step goal, estimate distance and calories burned, add those calories to your daily calorie budget, and give in-app rewards (step goal XP, step quests, and keeping your training streak on a training day when you reach your step goal). Workout data is used only for your workout history, calorie budget and the same in-app rewards. Calories burned, heart rate, weight and body fat read from Health Connect are used only for the displays and the calorie budget described above. Everything read from Health Connect is stored only on your device. It is <strong>never</strong> sent to us, to Google (other than Health Connect itself, which runs on your device), to analytics, to advertisers or to any third party, and it is never used for advertising or sold. The app's analytics never include health values.</p>
                 <p>The use of information received from Health Connect adheres to the <a href="https://support.google.com/googleplay/android-developer/answer/12991134" rel="noopener">Health Connect Permissions policy</a>, including the Limited Use requirements.</p>
-                <p>You can turn step tracking off at any time in the app's Steps screen, and remove any of the app's access in Health Connect or in your phone's settings.</p>
+                <p>You can turn step tracking off at any time in the app's Steps screen, turn any kind of data off in Settings &rarr; Connected devices, and remove any of the app's access in Health Connect or in your phone's settings.</p>
+
+                <h3>The watch app (optional)</h3>
+                <p>If you install The Brotherhood on a Wear OS watch, the watch app shows numbers the phone app already has: your steps, calories burned, active time, streak, level, water, your planned workouts and the workout in progress. It sends back what you do on the watch: sets you mark done, a workout you finish, water you add.</p>
+                <p>With your permission on the watch, it also uses the watch's sensors:</p>
+                <ul>
+                    <li><strong>Physical activity:</strong> the watch's daily step count is sent to the phone app, which uses the larger of its own count and the watch's for the day, never the two added. During a workout on the watch, the calories the watch measures are saved with that workout.</li>
+                    <li><strong>Heart rate:</strong> only while a workout runs on the watch. It is shown on the watch, and its average and peak are saved with that workout on your phone. The watch app does not read your heart rate at any other time.</li>
+                    <li><strong>Notifications:</strong> to keep a running workout on the watch face and to remind you in the evening when a training day is still open.</li>
+                </ul>
+                <p>Each of these is explained on the watch before it is asked for, and the watch app works without any of them.</p>
+                <p>This data travels only between your own watch and your own phone, over the link Android provides between a watch and its phone (the Wear OS Data Layer, part of Google Play services on your devices; when the two are not directly connected, Google may relay it in encrypted form). It is not sent to us, and it is never used for analytics or advertising. On the phone it is stored and used like the rest of your workout and step data described above. Uninstalling the watch app deletes what it stored on the watch.</p>
 
                 <h2>3. Food lookups (Open Food Facts)</h2>
                 <p>When you scan a food barcode or QR code, type a barcode, or tap "Search online", the app asks the Open Food Facts database (openfoodfacts.org, run by the non-profit Open Food Facts association) for that product, over an encrypted connection. Only the barcode or the words you searched for are sent, together with the app's name and version. Your food log, calorie goal, body details, steps and any account or device identifier are never sent. A product you then log is saved on your device, so later lookups of it need no connection.</p>
@@ -90,7 +109,7 @@
                 <p>The app uses the following services, all operated by Google. Data sent to them is encrypted in transit.</p>
                 <p><strong>Google Firebase Analytics</strong> - to understand in aggregate how the app is used, so we can improve it. It collects app interactions (for example, which screens are opened, workouts finished, levels reached, quests completed and items bought with the in-app currency), a summary of each finished workout (its type, duration, and number of exercises and sets - not the exercises or weights themselves), device and app information, and identifiers such as a Firebase app instance ID and, where allowed, your device's advertising ID. Nothing you type into the app (such as your name, bio, reminder titles or food searches) is sent. This data is pseudonymous: it is not linked to your name or email. We can see it in aggregate in the Firebase console.</p>
                 <p><strong>Google Firebase Crashlytics</strong> - to receive crash and error reports so we can fix bugs. It collects crash logs and diagnostic information (for example device model, Android version and the app's state when it crashed) and a Crashlytics installation identifier.</p>
-                <p><strong>Google Cloud Firestore (promo codes only)</strong> - only used when you redeem a promo code. To limit how often a code can be redeemed on one device, the app sends the code and a one-way hashed device fingerprint (derived from your device's Android ID, manufacturer and model; the original values cannot be recovered from it), and stores how many times that code was redeemed from it and when. If you never redeem a promo code, nothing is sent to Firestore.</p>
+                <p><strong>Google Cloud Firestore (promo codes only)</strong> - only used when you redeem a promo code. To limit how often a code can be redeemed on one device, the app sends the code and a one-way hashed device fingerprint (derived from your device's Android ID, manufacturer and model; the original values cannot be recovered from it), and stores how many times that code was redeemed from it and when. If you never redeem a promo code, nothing is sent to Firestore. Tester codes, which we give by hand to beta testers, are promo codes and work the same way.</p>
                 <p><strong>Google AdMob (advertising)</strong> - the app shows only optional rewarded ads, and only when you choose to watch one (for in-app currency). AdMob may collect your device's advertising ID, approximate location derived from your IP address, app interactions and diagnostic information to show, measure and protect ads, and may use it for personalized ads where you have allowed this. We do not have access to or control over the data AdMob collects. See how Google uses data from apps that use its services: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">https://policies.google.com/technologies/partner-sites</a></p>
                 <p><strong>Google Play Billing</strong> - payments for the Premium subscription and other in-app purchases are handled by Google Play. We never see your payment details; we receive only a purchase confirmation from Google Play, and the app asks Google Play whether a subscription is still active. You can manage or cancel a subscription at any time in Google Play (Payments &amp; subscriptions).</p>
                 <p>These services are governed by Google's Privacy Policy (<a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a>) and, for Firebase, Firebase's terms (<a href="https://firebase.google.com/terms" rel="noopener">https://firebase.google.com/terms</a>).</p>
@@ -111,6 +130,7 @@
                     <li><strong>Analytics and crash reports:</strong> turn them off at any time in Settings ("Share encrypted app-based usage analytics", "Share encrypted app-crash reports data").</li>
                     <li><strong>Ads personalization:</strong> reset or delete your advertising ID, or opt out of personalized ads, in your device settings (Settings &gt; Google &gt; Ads, on most devices). You only see an ad when you choose to watch one.</li>
                     <li><strong>Step tracking:</strong> turn it off in the Steps screen and revoke access in Health Connect or your phone's settings.</li>
+                    <li><strong>Beta and feedback:</strong> "Join the beta" in Settings opens Google Play's testing page, where you decide whether to join. "Send feedback" opens your own email app with an email to us that you can read and edit before you send it: below your words it lists the app version, Android version, device model, app language and the screen you came from. The app sends nothing itself.</li>
                     <li><strong>Notifications and permissions:</strong> change them at any time in your phone's settings.</li>
                 </ul>
 
@@ -132,10 +152,11 @@
                     <li><strong>Run at startup</strong> (boot completed) - restore your reminders after the phone restarts.</li>
                     <li><strong>Vibration</strong> - haptic feedback.</li>
                     <li><strong>Physical activity</strong> - only if you turn on step tracking with your phone's step counter.</li>
-                    <li><strong>Health Connect: read steps, exercise, distance, active calories and heart rate; write exercise</strong> - only the ones you allow, after you connect Health Connect.</li>
+                    <li><strong>Health Connect: read steps, exercise, distance, active and total calories burned, heart rate, resting heart rate, weight and body fat; write exercise, active calories burned, weight, nutrition and hydration</strong> - only the ones you allow, each asked for when you turn it on.</li>
                     <li><strong>Internet and network state</strong> - ads, analytics, crash reports, promo codes and food lookups.</li>
                     <li><strong>Advertising ID</strong> - ads and analytics (see section 4).</li>
                     <li><strong>Google Play Billing</strong> - in-app purchases and the Premium subscription.</li>
+                    <li><strong>On a Wear OS watch, if you install the watch app:</strong> physical activity (steps, workout calories), heart rate (during a workout only), notifications, vibration, run at startup, and a foreground service that keeps a running workout alive. The watch app has no internet permission.</li>
                 </ul>
                 <p>The app does not request location, camera, contacts, microphone or storage permissions (the plate scan uses your phone's camera app and the system photo picker, which need none).</p>
 
