@@ -68,6 +68,16 @@ The terms were written from each app's repo, not by a lawyer. Read each one once
 - **Billhook (new privacy policy and terms):** the website policy matches the policy text shipped in the app (dated 9 November) and adds the permission list and contact. The in-app text says the contact is "the developer email address shown on Billhook's Google Play listing"; make that coder.7g@gmail.com in Play Console, or change the pages. The name Billhook is still a working name.
 - WakeWay and Billhook show as "Coming soon". When they go live on Play, change their status and add the Google Play button, as for the other apps.
 
+## Privacy and terms update (4 December 2026)
+
+Brought up to date with each app's newest policy on its default branch, and with the code where the policy file lags behind it:
+
+- **Privacy changed:** Motivational Alarm, G7Keyboard, Square Race, The Brotherhood, The Sisterhood (dated December 4, 2026), WakeWay (its policy of November 25, 2026: promo codes) and ShareWave (rating and share request counters).
+- **Terms changed:** Motivational Alarm only (rewarded ads now give 15 Motivation, up to 3 a day; tester codes; the beta). Effective December 4, 2026.
+- **Unchanged:** every other terms page (no app repo has newer terms text), and the 7GLauncher, Billhook and ReadMD privacy policies (already match their repos).
+- Several of the new paragraphs (tester codes, Join the beta, feedback email, ad offer events) were written from the apps' code because the apps' own policy files don't have them yet. Copy them back into each app's policy file.
+- The ReadMD note below about three Firebase console settings is out of date: the page no longer promises them.
+
 ## Points to check for ReadMD (17 November 2026)
 
 - **Privacy policy:** the text of the app's `assets/privacy-policy/privacy-policy.md` (17 November 2026), unchanged. It promises three Firebase console settings: data retention 2 months, Google signals off, data sharing settings off. Set them in the Firebase project before this page goes live and before the app ships with analytics.
