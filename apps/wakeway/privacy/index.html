@@ -43,7 +43,7 @@
             <div class="wrap prose">
                 <p class="crumbs"><a href="../../../privacy/">Privacy policies</a> / <a href="../">WakeWay</a></p>
                 <h1>Privacy Policy for WakeWay</h1>
-                <p class="updated">Last updated: November 17, 2026</p>
+                <p class="updated">Last updated: November 25, 2026</p>
 
                 <p>WakeWay is an Android alarm app published by Code7G ("we", "us"). This policy explains what data stays on your device, what leaves it, who receives it and what choices you have. You don't need an account to use the app, and it has no sign-in.</p>
 
@@ -78,10 +78,12 @@
                 <p>Purchases and the WakeWay Plus subscription are handled by Google Play. We never receive your card number, bank details or billing address. The app receives a purchase confirmation from Google Play and uses it on your device to unlock what you bought, and asks Google Play whether a subscription is still active. See the Google Play terms: <a href="https://play.google.com/about/play-terms/" rel="noopener">https://play.google.com/about/play-terms/</a></p>
                 <h3>Fonts (Google Play services)</h3>
                 <p>Some fonts used in the app, such as clock styles, are downloaded through Google Play services the first time they are needed. The app sends only the font's name.</p>
+                <h3>Promo codes (Google Cloud Firestore, optional)</h3>
+                <p>If you enter a promo code under "Redeem a code", the app sends the code to Google Cloud Firestore (part of Firebase) to check whether it is valid and what it gives. When you claim it, the app also stores a record that this phone used the code: the record's name is a one-way hash of your device's Android ID together with the device maker and model, so the Android ID itself is never sent and the record can't be turned back into it. It holds only how many times the code was used on this phone (once) and when. Nothing is sent if you never enter a code. The record is used only to stop one phone from using a code twice.</p>
                 <p>All of these services are operated by Google. See Google's Privacy Policy (<a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a>) and how Google uses data from apps that use its services (<a href="https://policies.google.com/technologies/partner-sites" rel="noopener">https://policies.google.com/technologies/partner-sites</a>). We don't sell your data, and we don't share it with anyone other than these services, except where the law requires it. Google may process this data on servers outside your own country, under its data protection terms.</p>
 
                 <h2>How long data is kept</h2>
-                <p>Data on your device is kept until you delete it, clear the app's storage or uninstall the app. Analytics event data is kept by Google Analytics for the retention period we set there (at most 14 months) and then deleted; reports built from it contain only totals. Google's own retention rules apply to data collected through AdMob, the consent form and Google Play.</p>
+                <p>Data on your device is kept until you delete it, clear the app's storage or uninstall the app. Analytics event data is kept by Google Analytics for the retention period we set there (at most 14 months) and then deleted; reports built from it contain only totals. Google's own retention rules apply to data collected through AdMob, the consent form and Google Play. A promo code's per-phone record is kept as long as the code exists and is deleted with it.</p>
 
                 <h2>Your choices</h2>
                 <ul>
@@ -110,7 +112,7 @@
                     <li>Notifications, vibration, wake lock and foreground service (media playback): so alarms can ring and play their sound</li>
                     <li>Display over other apps (optional): to open the alarm screen when an alarm goes off while you are using your phone. Nothing is drawn over other apps.</li>
                     <li>Health Connect sleep data (optional): read-only, for the Sleep tab</li>
-                    <li>Internet and network state: for analytics, ads, the consent form, purchases and fonts</li>
+                    <li>Internet and network state: for analytics, ads, the consent form, purchases, fonts and promo codes</li>
                     <li>Advertising ID and Android's ad services permissions: added by Google AdMob, used for ads as described above</li>
                     <li>Billing: for purchases through Google Play</li>
                 </ul>

@@ -43,7 +43,7 @@
             <div class="wrap prose">
                 <p class="crumbs"><a href="../../../privacy/">Privacy policies</a> / <a href="../">Motivational Alarm</a></p>
                 <h1>Privacy Policy for Motivational Alarm</h1>
-                <p class="updated">Last updated: November 17, 2026</p>
+                <p class="updated">Last updated: December 4, 2026</p>
 
                 <p>Motivational Alarm is an Android app published by Code7G ("we", "us"). This policy explains what data stays on your device, what leaves it, who receives it and what choices you have. You don't need an account to use the app, and it has no sign-in.</p>
 
@@ -54,6 +54,7 @@
                     <li>Your streaks, quests, XP, Motivation balance and unlocked items</li>
                     <li>Your profile name, bio and profile picture</li>
                     <li>Videos you choose for "Create your own" alarms, and the names you give them</li>
+                    <li>Whether you tapped "Join the beta", and Tester access if you redeemed a tester code</li>
                 </ul>
                 <p>Android cloud backup is turned off for this app. If you uninstall the app or clear its storage, this data is deleted permanently.</p>
 
@@ -68,10 +69,12 @@
                 <ul>
                     <li>Alarms being created, dismissed or snoozed, with the snooze count</li>
                     <li>Quests, streaks, onboarding steps and permission choices</li>
-                    <li>Screens opened, offers shown, ads shown and purchases started or completed</li>
+                    <li>Screens opened, offers shown and purchases started or completed</li>
+                    <li>Ads: offers to watch an ad shown and tapped (with where in the app), ads loaded, shown or failed to load (with Google's error code), and rewards given for watched ads</li>
                     <li>Motivation earned or spent, and your balance as a rough range</li>
                     <li>Whether VIP or No Ads is active</li>
-                    <li>Promo codes being redeemed</li>
+                    <li>Promo codes being redeemed (the campaign name only, never the code itself)</li>
+                    <li>If you joined the beta: your answer to the short question after an update (better, worse or didn't notice) and the app version. Nothing you type is sent.</li>
                     <li>The name of a built-in alarm video you preview or assign. For a "Create your own" alarm only the word "custom" is sent, never the name you typed.</li>
                 </ul>
                 <p>We can see this data in the Firebase console. It is not linked to your real name or email address, because we don't collect them.</p>
@@ -89,7 +92,13 @@
                 <p>Some alarm videos are downloaded through Google Play when you need them.</p>
 
                 <h3>Promo codes (Google Cloud Firestore)</h3>
-                <p>Only if you redeem a promo code, the app sends that code and a one-way hash made from your device's Android ID, manufacturer and model to our Firestore database, where it is stored with the time of redemption. We keep this so that one device can't redeem the same code twice. Reinstalling the app doesn't reset it.</p>
+                <p>Only if you redeem a promo code, the app sends that code and a one-way hash made from your device's Android ID, manufacturer and model to our Firestore database, where it is stored with the time of redemption. We keep this so that one device can't redeem the same code twice. Reinstalling the app doesn't reset it. Tester codes, which we give to some testers, are promo codes and work the same way.</p>
+
+                <h3>Join the beta (Google Play)</h3>
+                <p>"Join the beta" in Settings opens Google Play's testing page for the app. Joining the beta happens on Google Play, under Google's terms. The app only remembers on your device that you tapped it, so it can ask you after an update how the new version feels.</p>
+
+                <h3>Feedback emails (optional)</h3>
+                <p>"Send feedback" in Settings opens your own email app with a message to coder.7g@gmail.com. Below the space for your text it fills in the app version, Android version, device model, app language and the name of the screen you came from. The app sends nothing itself: you see the whole email and decide whether to send it. If you send it, we receive your email address, what you wrote and those details, and use them to answer you and improve the app. If your phone has no email app, the address and the same text are copied to your clipboard instead.</p>
 
                 <p>All of these services are operated by Google. See Google's Privacy Policy (<a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a>) and the Firebase terms (<a href="https://firebase.google.com/terms" rel="noopener">https://firebase.google.com/terms</a>). We don't sell your data, and we don't share it with anyone other than these services, except where the law requires it.</p>
                 <p>Google may process this data on servers in the United States and other countries outside your own, under Google's data protection terms and their transfer safeguards.</p>
@@ -107,7 +116,7 @@
 
                 <h2>Your rights</h2>
                 <p>Depending on where you live, you may have the right to access, correct, delete or receive a copy of your personal data, to object to or restrict how it is used, and to withdraw consent at any time. To use these rights, contact us at the address below. Most of the data we can reach is tied to an identifier rather than your name, so we may need you to help us find it, and in some cases we may not be able to.</p>
-                <p>If you are in the EEA, the UK or Switzerland, we rely on your consent for analytics, crash reports and advertising, on performing our contract with you for purchases, and on our legitimate interest in preventing abuse for promo code records. You may also complain to your local data protection authority.</p>
+                <p>If you are in the EEA, the UK or Switzerland, we rely on your consent for analytics, crash reports and advertising, on performing our contract with you for purchases, on our legitimate interest in preventing abuse for promo code records, and on our legitimate interest in answering feedback emails you send us. You may also complain to your local data protection authority.</p>
                 <p>If you are in California or another US state with a similar law: we don't sell personal information for money. Giving Advertising IDs to Google for personalized ads may count as "sharing" under those laws, and you can opt out using the ad and consent settings above.</p>
 
                 <h2>Children</h2>
