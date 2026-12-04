@@ -68,6 +68,16 @@ The terms were written from each app's repo, not by a lawyer. Read each one once
 - **Billhook (new privacy policy and terms):** the website policy matches the policy text shipped in the app (dated 9 November) and adds the permission list and contact. The in-app text says the contact is "the developer email address shown on Billhook's Google Play listing"; make that coder.7g@gmail.com in Play Console, or change the pages. The name Billhook is still a working name.
 - WakeWay and Billhook show as "Coming soon". When they go live on Play, change their status and add the Google Play button, as for the other apps.
 
+## Terms update (5 December 2026)
+
+Terms written from each app's code and docs on its default branch (Square Race, G7Keyboard, The Brotherhood and The Sisterhood: `A1`; WakeWay: `main`). Effective December 5, 2026:
+
+- **Square Race:** what a chest is, the published odds ("Drop rates"), no chance at all in Belgium, Brazil and Spain ("How chests work here", meters instead of drop chances), the no-paid-chance rule for a Google Play country of Australia or an unknown one, how the country is found, promo and tester codes, Firestore, Settings > Licences. From `docs/loot-box-compliance.md`, `docs/promo-codes.md`, `docs/testers.md`, `docs/licences.md`, `views/setupView/ChestUi.kt`.
+- **The Brotherhood and The Sisterhood:** what Premium unlocks today, tester codes (Premium features for set days, no monthly gift, extended only by a new code), the Wear OS watch app (needs the phone app), Health Connect as an optional link, the one opt-in rewarded ad. Each from its own `docs/premium.md`, tester doc, `docs/wear.md`, `docs/health-connect.md`, `docs/economy.md`.
+- **WakeWay:** Firebase (Analytics with consent in the EEA, UK and Switzerland; Firestore for promo codes) and promo codes (Light Gems only). From `docs/promo-codes.md` and `docs/website-drafts.md`.
+- **G7Keyboard:** tester codes (checked on the phone, a thank-you line only), Join the beta and Send feedback, and a corrected Super Logging sentence. The privacy page (now dated December 5, 2026) got the same sentence.
+- **Super Logging and passwords:** the keyboard leaves out the text of fields whose input type is text password, visible password, web password or number password (`isPasswordField`, `utils/fieldAdaptation/FieldTypeChecks.kt`), decided once per field from its type when it gets focus. A field not marked as a password field is logged in full, including a password a web page shows by turning the field into a plain text field. Both pages now say this instead of "except in password fields". Copy the sentence into the app's own policy and terms files.
+
 ## Privacy and terms update (4 December 2026)
 
 Brought up to date with each app's newest policy on its default branch, and with the code where the policy file lags behind it:
