@@ -68,6 +68,11 @@ The terms were written from each app's repo, not by a lawyer. Read each one once
 - **Billhook (new privacy policy and terms):** the website policy matches the policy text shipped in the app (dated 9 November) and adds the permission list and contact. The in-app text says the contact is "the developer email address shown on Billhook's Google Play listing"; make that coder.7g@gmail.com in Play Console, or change the pages. The name Billhook is still a working name.
 - WakeWay and Billhook show as "Coming soon". When they go live on Play, change their status and add the Google Play button, as for the other apps.
 
+## Settings paths and ReadMD terms (6 December 2026)
+
+- **Privacy pages of Motivational Alarm, The Brotherhood, The Sisterhood and WakeWay (dated December 6, 2026):** the apps' Settings are now one screen with sections, so the analytics and crash switches and "Privacy Options" are given as in Settings, under Privacy & Data, with the old path for versions still in use (Motivational Alarm and WakeWay: Settings > Settings; The Brotherhood and The Sisterhood: Settings > Preferences & Privacy). Motivational Alarm's page now names the switches as the app shows them ("Share encrypted app-based usage analytics", "Share encrypted app-crash reports data"). Copy the new paths into Motivational Alarm's, The Brotherhood's and WakeWay's own policy files (The Sisterhood's already has them). Once no older version is in use, the "in older versions" parts can go.
+- **ReadMD terms (effective December 6, 2026):** the paragraph about changes now ends with "If you don't agree with them, you can stop using the app.", like every other app's terms (owner's yes, 6 December 2026).
+
 ## Terms update (5 December 2026)
 
 Terms written from each app's code and docs on its default branch (Square Race, G7Keyboard, The Brotherhood and The Sisterhood: `A1`; WakeWay: `main`). Effective December 5, 2026:
