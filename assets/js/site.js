@@ -36,6 +36,33 @@
         });
     }
 
+    // App videos: nothing is requested from YouTube until the visitor presses the panel. It is a link
+    // to the video in the HTML (the no-JS fallback); here it becomes a button that swaps in the player.
+    Array.prototype.forEach.call(document.querySelectorAll(".video-play"), function (play) {
+        play.setAttribute("role", "button");
+        function start(e) {
+            e.preventDefault();
+            var frame = document.createElement("iframe");
+            frame.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(play.getAttribute("data-video")) + "?autoplay=1&playsinline=1";
+            frame.title = play.getAttribute("data-title");
+            frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+            frame.allowFullscreen = true;
+            // YouTube's player refuses to start when it gets no referrer at all.
+            frame.referrerPolicy = "strict-origin-when-cross-origin";
+            play.parentNode.replaceChild(frame, play);
+            frame.focus();
+        }
+        play.addEventListener("click", function (e) {
+            // Ctrl, Cmd or Shift click keeps its normal meaning: open the video in a new tab or window.
+            if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+            start(e);
+        });
+        // Links answer to Enter by themselves; a button also has to answer to Space.
+        play.addEventListener("keydown", function (e) {
+            if (e.key === " " || e.key === "Spacebar") start(e);
+        });
+    });
+
     var toggle = document.getElementById("themeToggle");
     if (!toggle) return;
 
