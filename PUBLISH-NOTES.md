@@ -72,7 +72,7 @@ The terms were written from each app's repo, not by a lawyer. Read each one once
 
 - 7GLauncher, WakeWay, ReadMD and ShareWave have the "On Google Play" status and the Google Play button. Older notes below that call them "Coming soon" describe the site as it was then. Billhook and AGTA are still "Coming soon".
 - The nine live apps' pages show their listing video. Nothing is requested from YouTube until the visitor presses play.
-- No privacy or terms page was changed. The terms of 7GLauncher, WakeWay and ShareWave still say the app isn't on Google Play yet (7GLauncher's also "When it is on Google Play, it will be a paid app"); change them together with each app's own terms file.
+- Terms of 7GLauncher, WakeWay and ShareWave (effective December 16, 2026, owner's yes): the "isn't on Google Play yet" sentence is gone and 7GLauncher's terms call it a paid app on Google Play; make the same change in each app's own terms file. No privacy page was changed.
 
 ## Settings paths and ReadMD terms (6 December 2026)
 
