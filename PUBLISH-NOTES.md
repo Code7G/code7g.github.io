@@ -13,11 +13,11 @@ Paste each one into Play Console > the app > Policy and programs > App content >
 | Square Race | https://code7g.github.io/apps/square-race/privacy/ |
 | The Brotherhood | https://code7g.github.io/apps/the-brotherhood/privacy/ |
 | The Sisterhood | https://code7g.github.io/apps/the-sisterhood/privacy/ |
-| 7GLauncher (not on Play yet) | https://code7g.github.io/apps/7glauncher/privacy/ |
-| WakeWay (not on Play yet, new) | https://code7g.github.io/apps/wakeway/privacy/ |
+| 7GLauncher | https://code7g.github.io/apps/7glauncher/privacy/ |
+| WakeWay | https://code7g.github.io/apps/wakeway/privacy/ |
 | Billhook (not on Play yet, new) | https://code7g.github.io/apps/billhook/privacy/ |
-| ReadMD (not on Play yet, new) | https://code7g.github.io/apps/readmd/privacy/ |
-| ShareWave (not on Play yet, new) | https://code7g.github.io/apps/sharewave/privacy/ |
+| ReadMD | https://code7g.github.io/apps/readmd/privacy/ |
+| ShareWave | https://code7g.github.io/apps/sharewave/privacy/ |
 
 All privacy policies are listed at https://code7g.github.io/privacy/.
 
@@ -32,11 +32,11 @@ Each app has its own terms page, effective 16 November 2026. Play Console has no
 | Square Race | https://code7g.github.io/apps/square-race/terms/ |
 | The Brotherhood | https://code7g.github.io/apps/the-brotherhood/terms/ |
 | The Sisterhood | https://code7g.github.io/apps/the-sisterhood/terms/ |
-| 7GLauncher (not on Play yet) | https://code7g.github.io/apps/7glauncher/terms/ |
-| WakeWay (not on Play yet) | https://code7g.github.io/apps/wakeway/terms/ |
+| 7GLauncher | https://code7g.github.io/apps/7glauncher/terms/ |
+| WakeWay | https://code7g.github.io/apps/wakeway/terms/ |
 | Billhook (not on Play yet) | https://code7g.github.io/apps/billhook/terms/ |
-| ReadMD (not on Play yet) | https://code7g.github.io/apps/readmd/terms/ |
-| ShareWave (not on Play yet) | https://code7g.github.io/apps/sharewave/terms/ |
+| ReadMD | https://code7g.github.io/apps/readmd/terms/ |
+| ShareWave | https://code7g.github.io/apps/sharewave/terms/ |
 
 ## Website field in Play Console
 
@@ -67,6 +67,12 @@ The terms were written from each app's repo, not by a lawyer. Read each one once
 - **WakeWay (new privacy policy and terms):** written from the app's code. The app has no Firebase (removed), so the policy says there is no analytics or crash reporting. Its in-app "Privacy & Data Usage" text still says it uses Firebase, and needs fixing in the app before release. The ad unit ids are still Google's test ids. No support email was found in the repo; the pages use coder.7g@gmail.com. The app page has the icon (drawn from the app's vector icon), and since 23 November the v2 store screenshots and feature graphic.
 - **Billhook (new privacy policy and terms):** the website policy matches the policy text shipped in the app (dated 9 November) and adds the permission list and contact. The in-app text says the contact is "the developer email address shown on Billhook's Google Play listing"; make that coder.7g@gmail.com in Play Console, or change the pages. The name Billhook is still a working name.
 - WakeWay and Billhook show as "Coming soon". When they go live on Play, change their status and add the Google Play button, as for the other apps.
+
+## Four more apps on Google Play, and videos (16 December 2026)
+
+- 7GLauncher, WakeWay, ReadMD and ShareWave have the "On Google Play" status and the Google Play button. Older notes below that call them "Coming soon" describe the site as it was then. Billhook and AGTA are still "Coming soon".
+- The nine live apps' pages show their listing video. Nothing is requested from YouTube until the visitor presses play.
+- No privacy or terms page was changed. The terms of 7GLauncher, WakeWay and ShareWave still say the app isn't on Google Play yet (7GLauncher's also "When it is on Google Play, it will be a paid app"); change them together with each app's own terms file.
 
 ## Settings paths and ReadMD terms (6 December 2026)
 
