@@ -242,7 +242,7 @@ a.card:hover .app-icon { transform: scale(1.06) rotate(-2deg); }
 .hero-art { display: none; }
 @media (min-width: 900px) {
     .hero-grid { grid-template-columns: 1.4fr 1fr; }
-    /* Three columns, middle one shifted down, so six icons read as a loose cluster, not a table. */
+    /* Three columns, middle one shifted down, so the nine icons read as a loose cluster, not a table. */
     .hero-art { display: grid; grid-template-columns: repeat(3, 108px); gap: 20px; justify-content: center; }
     .hero-art a { display: block; border-radius: 26px; transition: transform 0.2s ease; }
     .hero-art a:nth-child(3n+2) { transform: translateY(22px); }
@@ -256,6 +256,9 @@ a.card:hover .app-icon { transform: scale(1.06) rotate(-2deg); }
     .hero-art a:nth-child(4) img { animation-delay: -3s; }
     .hero-art a:nth-child(5) img { animation-delay: -4s; }
     .hero-art a:nth-child(6) img { animation-delay: -5s; }
+    .hero-art a:nth-child(7) img { animation-delay: -1.5s; }
+    .hero-art a:nth-child(8) img { animation-delay: -2.5s; }
+    .hero-art a:nth-child(9) img { animation-delay: -3.5s; }
 }
 .app-icon-text {
     display: grid; place-items: center; font-family: var(--mono); font-weight: 700; font-size: 1.05rem;
