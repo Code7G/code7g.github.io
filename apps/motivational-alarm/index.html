@@ -51,11 +51,12 @@
                     <div>
                         <h1>Motivational Alarm</h1>
                         <p class="tagline">Wake up motivated with alarms that prepare you for success.</p>
-                        <span class="status status-live">On Google Play</span>
+                        <span class="status status-live">On Google Play</span><template data-app-store="motivational-alarm"> <span class="status status-live">On the App Store</span></template>
                     </div>
                 </div>
                 <div class="actions">
                     <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.code7g.motivationalalarm" rel="noopener">Get it on Google Play</a>
+                    <template data-app-store="motivational-alarm"><a class="btn btn-primary" data-app-store-link rel="noopener">View on the App Store</a></template>
                     <a class="btn" href="privacy/">Privacy policy</a>
                     <a class="btn" href="terms/">Terms of service</a>
                 </div>
@@ -64,6 +65,7 @@
 
         <section class="section section-tight" aria-label="Screenshots">
             <div class="wrap">
+                <template data-app-store="motivational-alarm" data-app-store-needs-pictures><h2 class="shots-label">Android</h2></template>
                 <div class="shots">
                     <img src="../../assets/img/motivational-alarm/01_the_alarm_that_builds_legends.webp" alt="Screenshot: the alarm that builds legends" width="540" height="960" decoding="async">
                     <img src="../../assets/img/motivational-alarm/02_choose_what_wakes_you_up.webp" alt="Screenshot: choose what wakes you up" width="540" height="960" decoding="async">
@@ -76,6 +78,17 @@
                 </div>
             </div>
         </section>
+
+        <!-- iPhone pictures: put the files in assets/img/motivational-alarm/ios/ and list them here. Without any, the row stays away. -->
+        <template data-app-store="motivational-alarm" data-app-store-needs-pictures>
+            <section class="section section-tight" aria-labelledby="iphone-shots-heading">
+                <div class="wrap">
+                    <h2 class="shots-label" id="iphone-shots-heading">iPhone</h2>
+                    <div class="shots shots-iphone">
+                    </div>
+                </div>
+            </section>
+        </template>
 
         <section class="section" aria-labelledby="video-heading">
             <div class="wrap">
