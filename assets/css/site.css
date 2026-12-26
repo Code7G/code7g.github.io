@@ -207,6 +207,7 @@ html:not(.js) .theme-toggle { display: none; }
 /* No brightness filter on hover: it would lift the fill and push white-text contrast below AA. */
 .btn-primary:hover { box-shadow: 0 8px 24px rgba(178, 96, 238, 0.24), 0 4px 14px rgba(31, 242, 203, 0.22); }
 .btn svg { width: 18px; height: 18px; }
+.btn-small { padding: 7px 14px; font-size: 0.88rem; }
 
 /* ---------- Sections ---------- */
 .section { padding: clamp(28px, 6vw, 64px) 0; }
@@ -227,13 +228,13 @@ html:not(.js) .theme-toggle { display: none; }
 }
 /* On hover the border turns into the logo gradient: the card colour fills the padding box and the
    gradient shows only through the 1px transparent border. */
-a.card:hover {
+.card:hover {
     text-decoration: none; transform: translateY(-4px); box-shadow: var(--shadow-hover); border-color: transparent;
     background: linear-gradient(var(--bg-card), var(--bg-card)) padding-box,
                 linear-gradient(135deg, var(--logo-aqua), var(--logo-purple)) border-box;
 }
 .card .app-icon { transition: transform 0.25s ease; }
-a.card:hover .app-icon { transform: scale(1.06) rotate(-2deg); }
+.card:hover .app-icon { transform: scale(1.06) rotate(-2deg); }
 .card-top { display: flex; align-items: center; gap: 14px; }
 .app-icon { width: 60px; height: 60px; border-radius: 15px; flex: none; background: var(--bg-soft); box-shadow: 0 0 0 1px var(--border); }
 
@@ -265,6 +266,15 @@ a.card:hover .app-icon { transform: scale(1.06) rotate(-2deg); }
     color: #fff; background: linear-gradient(135deg, #1b2333, #2b3a55);
 }
 .card h3 { margin: 0; font-size: 1.15rem; }
+/* On the apps page a card is a box, because it can hold a store button beside the link to the app's page.
+   The name is the link, stretched over the whole card; the button sits above it. */
+.card-link { color: inherit; }
+.card-link:hover { text-decoration: none; }
+.card-link::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
+.card-link:focus-visible { outline: none; }
+.card-link:focus-visible::after { outline: 2px solid var(--accent); outline-offset: 3px; }
+.card-foot { margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.card-foot .btn { position: relative; z-index: 1; }
 .card p { margin: 0; color: var(--muted); font-size: 0.96rem; }
 .card .more { margin-top: auto; font-weight: 600; color: var(--accent); font-size: 0.93rem; }
 
@@ -314,6 +324,9 @@ a.card:hover .app-icon { transform: scale(1.06) rotate(-2deg); }
 /* Landscape screenshots (AGTA's terminal captures, 1200 x 600). */
 .shots-wide { grid-auto-columns: clamp(260px, 84vw, 600px); }
 .shots-wide img { aspect-ratio: 2 / 1; }
+/* iPhone screenshots keep Apple's taller shape (1320 x 2868). */
+.shots-iphone img { aspect-ratio: 1320 / 2868; }
+.section .shots-label { font-size: 1.1rem; margin: 0 4px 12px; }
 .shots::-webkit-scrollbar { height: 8px; }
 .shots::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 8px; }
 
@@ -374,12 +387,14 @@ html:not(.js) .video-note { display: none; }
 .policy { padding: clamp(40px, 7vw, 72px) 0; }
 .policy h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); margin: 0 0 8px; }
 .policy .updated { color: var(--muted); margin: 0 0 32px; }
+.policy .for-platform { padding: 12px 16px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg-card); }
 .policy-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; max-width: 640px; }
 .policy-list a {
     display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-radius: var(--radius-sm);
     background: var(--bg-card); border: 1px solid var(--border); color: var(--strong); font-weight: 600;
 }
 .policy-list a:hover { border-color: var(--accent); text-decoration: none; }
+.policy-list .platform { margin-left: auto; color: var(--muted); font-weight: 500; font-size: 0.88rem; text-align: right; }
 .policy-list img { width: 40px; height: 40px; border-radius: 10px; }
 
 /* ---------- Contact ---------- */

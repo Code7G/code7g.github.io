@@ -51,18 +51,21 @@
                     <div>
                         <h1>Billhook</h1>
                         <p class="tagline">Write quotes on site, turn them into invoices and send a PDF. Pay once.</p>
-                        <span class="status status-soon">Coming soon</span>
+                        <span class="status status-soon" data-app-store-off="billhook">Coming soon</span><template data-app-store="billhook"> <span class="status status-live">On the App Store</span></template>
                     </div>
                 </div>
                 <div class="actions">
+                    <template data-app-store="billhook"><a class="btn btn-primary" data-app-store-link rel="noopener">View on the App Store</a></template>
                     <a class="btn" href="privacy/">Privacy policy</a>
                     <a class="btn" href="terms/">Terms of service</a>
                 </div>
+                <template data-app-store="billhook"><p class="note">For iPhone and iPad: <a href="privacy/ios/">Privacy policy</a> &middot; <a href="terms/ios/">Terms of service</a></p></template>
             </div>
         </section>
 
         <section class="section section-tight" aria-label="Screenshots">
             <div class="wrap">
+                <template data-app-store="billhook" data-app-store-needs-pictures><h2 class="shots-label">Android</h2></template>
                 <div class="shots">
                     <img src="../../assets/img/billhook/01_list.webp" alt="Screenshot: all your quotes and invoices in one list" width="540" height="960" decoding="async">
                     <img src="../../assets/img/billhook/02_quote.webp" alt="Screenshot: writing a quote on site" width="540" height="960" decoding="async">
@@ -76,12 +79,31 @@
             </div>
         </section>
 
+        <!-- iPhone pictures: put the files in assets/img/billhook/ios/ and list them here. Without any, the row stays away. -->
+        <template data-app-store="billhook" data-app-store-needs-pictures>
+            <section class="section section-tight" aria-labelledby="iphone-shots-heading">
+                <div class="wrap">
+                    <h2 class="shots-label" id="iphone-shots-heading">iPhone</h2>
+                    <div class="shots shots-iphone">
+                        <img src="../../assets/img/billhook/ios/01_documents.webp" alt="iPhone screenshot: all your quotes and invoices in one list" width="540" height="1173" loading="lazy" decoding="async">
+                        <img src="../../assets/img/billhook/ios/02_editor.webp" alt="iPhone screenshot: writing a quote on site" width="540" height="1173" loading="lazy" decoding="async">
+                        <img src="../../assets/img/billhook/ios/03_quote.webp" alt="iPhone screenshot: a quote with its Turn into invoice button" width="540" height="1173" loading="lazy" decoding="async">
+                        <img src="../../assets/img/billhook/ios/04_pdf_page.webp" alt="iPhone screenshot: the PDF of an invoice" width="540" height="1173" loading="lazy" decoding="async">
+                        <img src="../../assets/img/billhook/ios/05_unpaid.webp" alt="iPhone screenshot: unpaid and overdue invoices" width="540" height="1173" loading="lazy" decoding="async">
+                        <img src="../../assets/img/billhook/ios/06_prices.webp" alt="iPhone screenshot: the price list" width="540" height="1173" loading="lazy" decoding="async">
+                        <img src="../../assets/img/billhook/ios/07_customers.webp" alt="iPhone screenshot: the customer list" width="540" height="1173" loading="lazy" decoding="async">
+                        <img src="../../assets/img/billhook/ios/08_settings.webp" alt="iPhone screenshot: backing up to a file and restoring from it" width="540" height="1173" loading="lazy" decoding="async">
+                    </div>
+                </div>
+            </section>
+        </template>
+
         <section class="section">
             <div class="wrap prose">
                 <h2>About</h2>
                 <p>Write a quote on the job, turn it into an invoice with one tap, and send it as a PDF. Billhook is for people who work alone in a trade: plumbers, electricians, cleaners, gardeners, handymen.</p>
-                <p>Your first 10 documents are free. After that, one in-app purchase removes the limit. There is no subscription, and Google Play shows your local price before you buy. If you never buy, everything you made stays readable and shareable, quotes can still become invoices, and backup and export keep working.</p>
-                <p>Your documents, customers and prices are stored on your phone. There is no Billhook account or server, and buying through Google Play is the only part of the app that uses the internet.</p>
+                <p>Your first 10 documents are free. After that, one in-app purchase removes the limit. There is no subscription, and the store shows your local price before you buy. If you never buy, everything you made stays readable and shareable, quotes can still become invoices, and backup and export keep working.</p>
+                <p>Your documents, customers and prices are stored on your phone. There is no Billhook account or server, and buying is the only part of the app that uses the internet.</p>
                 <p>It isn't on Google Play yet.</p>
             </div>
         </section>
@@ -129,7 +151,7 @@
         <section class="section">
             <div class="wrap">
                 <dl class="facts">
-                    <div><dt>Platform</dt><dd>Android 8.0 or later, phones and tablets</dd></div>
+                    <div><dt>Platform</dt><dd>Android 8.0 or later, phones and tablets<template data-app-store="billhook">. iPhone and iPad with iOS 18 or iPadOS 18 or later</template></dd></div>
                     <div><dt>Price</dt><dd>10 free documents, then a one-time purchase</dd></div>
                     <div><dt>Ads</dt><dd>No</dd></div>
                     <div><dt>Account</dt><dd>Not needed</dd></div>

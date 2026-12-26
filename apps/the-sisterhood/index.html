@@ -51,11 +51,12 @@
                     <div>
                         <h1>The Sisterhood</h1>
                         <p class="tagline">Train, track calories, water and steps, and keep your streak. Made for women.</p>
-                        <span class="status status-live">On Google Play</span>
+                        <span class="status status-live">On Google Play</span><template data-app-store="the-sisterhood"> <span class="status status-live">On the App Store</span></template>
                     </div>
                 </div>
                 <div class="actions">
                     <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.code7g.thesisterhoodapp" rel="noopener">Get it on Google Play</a>
+                    <template data-app-store="the-sisterhood"><a class="btn btn-primary" data-app-store-link rel="noopener">View on the App Store</a></template>
                     <a class="btn" href="privacy/">Privacy policy</a>
                     <a class="btn" href="terms/">Terms of service</a>
                 </div>
@@ -64,6 +65,7 @@
 
         <section class="section section-tight" aria-label="Screenshots">
             <div class="wrap">
+                <template data-app-store="the-sisterhood" data-app-store-needs-pictures><h2 class="shots-label">Android</h2></template>
                 <div class="shots">
                     <img src="../../assets/img/the-sisterhood/01_home.webp" alt="Screenshot: home screen" width="540" height="960" decoding="async">
                     <img src="../../assets/img/the-sisterhood/02_programs.webp" alt="Screenshot: training programs" width="540" height="960" decoding="async">
@@ -76,6 +78,17 @@
                 </div>
             </div>
         </section>
+
+        <!-- iPhone pictures: put the files in assets/img/the-sisterhood/ios/ and list them here. Without any, the row stays away. -->
+        <template data-app-store="the-sisterhood" data-app-store-needs-pictures>
+            <section class="section section-tight" aria-labelledby="iphone-shots-heading">
+                <div class="wrap">
+                    <h2 class="shots-label" id="iphone-shots-heading">iPhone</h2>
+                    <div class="shots shots-iphone">
+                    </div>
+                </div>
+            </section>
+        </template>
 
         <section class="section" aria-labelledby="video-heading">
             <div class="wrap">
