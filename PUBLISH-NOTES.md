@@ -38,6 +38,33 @@ Each app has its own terms page, effective 16 November 2026. Play Console has no
 | ReadMD | https://code7g.github.io/apps/readmd/terms/ |
 | ShareWave | https://code7g.github.io/apps/sharewave/terms/ |
 
+## Addresses for App Store Connect (added 27 December 2026)
+
+These pages are for the iPhone and iPad versions only. Play Console keeps the addresses in the tables above.
+
+| App | Privacy policy URL | Terms of Service URL |
+|---|---|---|
+| Billhook | https://code7g.github.io/apps/billhook/privacy/ios/ | https://code7g.github.io/apps/billhook/terms/ios/ |
+| ReadMD | https://code7g.github.io/apps/readmd/privacy/ios/ | https://code7g.github.io/apps/readmd/terms/ios/ |
+
+- The privacy policy address goes in the app's Privacy Policy URL field.
+- Apple's own standard licence agreement applies to an app unless a custom one is entered in App Store Connect. The terms pages were written to follow Apple's minimum terms for a custom one.
+- Apple's minimum terms ask for the developer's name, address, phone number and email. The pages give the name Code7G and the email address only.
+- The four pages are dated December 27, 2026. If they go live on another day, change the date on each.
+
+## When an app goes live on the App Store
+
+1. Open `https://apps.apple.com/app/id<number>` in a private browser window and check that the app's page opens. The number is the app's Apple ID in App Store Connect.
+2. Check that the app has its iPhone policy and terms pages. If it doesn't, make them first (README, "Adding iPhone pages and pictures to an app"); the check in step 4 fails without them.
+3. In `assets/js/site.js`, put the address between the quotes on the app's line in `APP_STORE`, for example `"billhook": "https://apps.apple.com/app/id1234567890"`. No other file has to change for the button, labels, pictures and links to appear.
+4. Run `python tools/check_links.py`. It must end with "No problems found." and name the app after "On the App Store:".
+5. Read the app's page once for sentences that speak only of Android. The home page's introduction says "makes Android apps" and counts the apps on Google Play; change it by hand when it no longer fits.
+6. Commit and publish, then open the app's page and the apps page on a phone and press the button.
+
+To take the button away again, set the line back to `""`.
+
+**When Billhook goes live on Google Play:** on its page, replace the "Coming soon" label with "On Google Play" (without the `data-app-store-off` attribute), add the "Get it on Google Play" button before the App Store template, and remove "It isn't on Google Play yet." On its cards in `apps/index.html` and `index.html`, change the label the same way. In `apps/index.html` also move the card to the released apps and remove its `data-app-store-move` attribute.
+
 ## Website field in Play Console
 
 Optional: each app's store listing contact details can point to its page here, for example https://code7g.github.io/apps/g7keyboard/.
