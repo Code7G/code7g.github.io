@@ -40,17 +40,22 @@ Each app has its own terms page, effective 16 November 2026. Play Console has no
 
 ## Addresses for App Store Connect (added 27 December 2026)
 
-These pages are for the iPhone and iPad versions only. Play Console keeps the addresses in the tables above.
+These pages are for the iPhone versions only (Billhook and ReadMD: iPhone and iPad). Play Console keeps the addresses in the tables above.
 
 | App | Privacy policy URL | Terms of Service URL |
 |---|---|---|
 | Billhook | https://code7g.github.io/apps/billhook/privacy/ios/ | https://code7g.github.io/apps/billhook/terms/ios/ |
 | ReadMD | https://code7g.github.io/apps/readmd/privacy/ios/ | https://code7g.github.io/apps/readmd/terms/ios/ |
+| Motivational Alarm | https://code7g.github.io/apps/motivational-alarm/privacy/ios/ | https://code7g.github.io/apps/motivational-alarm/terms/ios/ |
+| Square Race | https://code7g.github.io/apps/square-race/privacy/ios/ | https://code7g.github.io/apps/square-race/terms/ios/ |
+| The Brotherhood | https://code7g.github.io/apps/the-brotherhood/privacy/ios/ | https://code7g.github.io/apps/the-brotherhood/terms/ios/ |
+| The Sisterhood | https://code7g.github.io/apps/the-sisterhood/privacy/ios/ | https://code7g.github.io/apps/the-sisterhood/terms/ios/ |
 
 - The privacy policy address goes in the app's Privacy Policy URL field.
-- Apple's own standard licence agreement applies to an app unless a custom one is entered in App Store Connect. The terms pages were written to follow Apple's minimum terms for a custom one.
+- Apple's own standard licence agreement applies to an app unless a custom one is entered in App Store Connect. The terms pages of Billhook and ReadMD were written to follow Apple's minimum terms for a custom one. Those of Motivational Alarm, Square Race, The Brotherhood and The Sisterhood name Apple's standard agreement as the licence and link to it, so enter no custom one for these four.
 - Apple's minimum terms ask for the developer's name, address, phone number and email. The pages give the name Code7G and the email address only.
-- The four pages are dated December 27, 2026. If they go live on another day, change the date on each.
+- The pages of Billhook and ReadMD are dated December 27, 2026, those of the other four apps January 1, 2027. If they go live on another day, change the date on each.
+- The privacy pages of Motivational Alarm, Square Race, The Brotherhood and The Sisterhood say that the iPhone app has no ads, analytics or crash reports. If an iPhone version gets any of these, update its page before that version is released.
 
 ## When an app goes live on the App Store
 
